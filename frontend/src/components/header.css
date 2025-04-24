@@ -1,0 +1,171 @@
+/* Header Styles */
+.header {
+  width: 100%;
+  padding: 0 20px;
+  background: rgba(0, 0, 0, 0.91);
+  box-shadow: 0 4px 8px rgba(167, 39, 39, 0.5);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 120px;
+}
+
+/* Header Content Container */
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+/* Logo Container */
+.header-logo-container,
+.header-title-container,
+.header-user-profile {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Logo Styles */
+.header-logo {
+  width: 100px;
+  height: auto;
+  margin-left: 100px;
+}
+
+/* Title Container */
+.header-title-container {
+  flex-direction: column;
+  text-align: center;
+  padding-bottom: 50px;
+  margin-top: 50px;
+}
+
+/* Header Title */
+.header-title {
+  margin: 0;
+  font-size: 24px;
+  color: #ffffff;
+}
+
+/* Slogan Text */
+.header-slogan {
+  font-size: 18px;
+  color: #888;
+}
+
+/* User Profile Container */
+.header-user-profile-container {
+  text-align: center;
+  margin-right: 150px;
+}
+
+/* User Icon */
+.header-user-icon {
+  font-size: 60px;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+/* Username */
+.header-username {
+  font-size: 14px;
+  color: #fff;
+  margin-top: 5px;
+  text-align: center;
+}
+
+/* Responsive Styles for Smaller Screens */
+@media (max-width: 768px) {
+  /* Header Adjustments for Small Screens */
+  .header {
+    height: 100px;
+    padding: 0 10px;
+  }
+
+  /* Logo Adjustments for Small Screens */
+  .header-logo {
+    width: 80px;
+    margin-left: 50px;
+  }
+
+  /* Title Container Adjustments for Small Screens */
+  .header-title-container {
+    padding-bottom: 30px;
+    margin-top: 30px;
+  }
+
+  /* Header Title Adjustments */
+  .header-title {
+    font-size: 20px;
+  }
+
+  /* Slogan Text Adjustments */
+  .header-slogan {
+    font-size: 14px;
+  }
+
+  /* User Profile Container Adjustments */
+  .header-user-profile-container {
+    margin-right: 30px;
+  }
+
+  /* User Icon Adjustments */
+  .header-user-icon {
+    font-size: 50px;
+  }
+
+  /* Username Adjustments */
+  .header-username {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  /* Header Adjustments for Even Smaller Screens */
+  .header {
+    height: 80px;
+  }
+
+  /* Logo Adjustments for Even Smaller Screens */
+  .header-logo {
+    width: 60px;
+    margin-left: 20px;
+  }
+
+  /* Title Container Adjustments for Even Smaller Screens */
+  .header-title-container {
+    padding-bottom: 10px;
+    margin-top: 10px;
+  }
+
+  /* Header Title Adjustments */
+  .header-title {
+    font-size: 18px;
+  }
+
+  /* Slogan Text Adjustments */
+  .header-slogan {
+    font-size: 12px;
+  }
+
+  /* User Profile Container Adjustments */
+  .header-user-profile-container {
+    margin-left: 15px;
+  }
+
+  /* User Icon Adjustments */
+  .header-user-icon {
+    font-size: 40px;
+  }
+
+  /* Username Adjustments */
+  .header-username {
+    font-size: 10px;
+  }
+}

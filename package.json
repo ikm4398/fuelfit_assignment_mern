@@ -1,0 +1,12 @@
+{
+  "name": "fitfuel",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "concurrently \"npm run start --prefix backend\" \"npm run start --prefix frontend\"",
+    "backend": "node backend/server.js",
+    "frontend": "react-scripts start"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
